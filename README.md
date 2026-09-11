@@ -17,7 +17,7 @@
 ### Clonación del repositorio
 
 ```bash
-git clone https://github.com/JaviSilver/AsanaYoga.git
+git clone https://github.com/javiermesmor/AsanaYoga.git
 cd AsanaYoga
 ````
 
