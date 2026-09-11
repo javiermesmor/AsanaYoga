@@ -43,8 +43,8 @@ Este proyecto está bajo la licencia **MIT**. Consulta el archivo `LICENSE` para
 
 ## 📞 Contacto
 
-- **Autor**: Javi Silver  
-- **Email/GitHub**: [@JaviSilver](https://github.com/JaviSilver)  
+- **Autor**: Javier Mesonero Moro
+- **Email/GitHub**: [@JaviSilver](https://github.com/javiermesmor)  
 - Para dudas o sugerencias, abre un **issue** o envíame un mensaje.
 
 ---
